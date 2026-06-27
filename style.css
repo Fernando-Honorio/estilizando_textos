@@ -1,0 +1,23 @@
+h1 {
+    color: red;
+    font-size: 50px;
+    font-family: "Roboto Mono", monospace;
+    font-weight: lighter;
+    font-style: italic;
+    text-shadow: 5px 5px 10px red; /* Sombra do texto */
+}
+
+p {
+    color: blue;
+    font-size: 20px;
+    font-family: "Roboto Mono", monospace;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 30px; /* Espaçamento entre linhas */
+    letter-spacing: 5px; /* Espaçamento entre letras */
+    word-spacing: 10px; /* Espaçamento entre palavras */
+    align-items: center; /* Alinhamento vertical */
+    text-align: justify; /* Alinhamento horizontal */
+    text-transform: uppercase; /* Transformação de texto para maiúsculas */
+    text-decoration: underline; /* Decoração de texto */
+}
